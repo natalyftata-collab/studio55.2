@@ -1,0 +1,534 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+body{
+    height: 1700px;
+    background-color: #151414;
+}
+
+header{
+    height: 80px;
+    display: flex;
+    align-items: center;
+    padding: 70px;
+    background-color: transparent;
+    flex-direction: row;
+}
+a {
+    text-decoration: none;
+    padding: 0 15px;
+    color: #ffffff;
+    
+}
+.logo{
+    display: flex;
+    height: 120px;
+    width: 200px;
+    position: relative;
+    right: 50px;
+    
+}
+.menu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 150px;
+    list-style: none; 
+    padding: 20px 150px;
+    margin: 90px;
+    font-size: 30px;
+}
+nav a:hover{
+    
+    color: #a67d2b;
+    transform: scale(1.3);
+}
+.menu li a {
+    text-decoration: none;
+    color: white;
+    padding: 0 15px;
+    
+}
+main{
+    font-size: 60%;
+    display: flex;
+    justify-content: center;
+}
+.linhapai{
+    display: flex;
+    flex-direction: column;
+    width: 99%;
+    align-items: center;
+    gap: 10px;
+    color: #ffffff;
+    font-family: sans-serif;
+}
+.linha{
+    height: 2px;
+    background-color: #a67d2b;
+    width: 99%;
+    margin: 10px 0px;
+}
+button{
+    font-size: 30px;
+    background: transparent;
+    color: #ffff;
+    font-family: sans-serif;
+    border: 2px solid #a67d2b; 
+    border-radius: 4px;        
+    cursor: pointer;
+    padding: 2px 8px;   
+}
+.dias-semana {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+    margin: 10px ;
+    gap: 65px;   
+}
+  .dias-semana span {
+    display: block;
+    text-transform: lowercase; 
+}
+.horas{
+    display:flex;
+    justify-content: start;
+    align-items: start;
+    padding:0;
+    margin: 40px 10px;
+    gap: 50px;
+}
+label{
+    color: #fff;
+    display: flex;
+    margin: 30px 10px;
+    font-size: 3vh;   
+}
+select {
+    width: 600px;
+    padding: 10px;
+    border: 1px solid #fff;
+    border-radius: 8px;
+    background-color: #000000;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer 
+}
+.agendar{
+    display: flex;
+    margin: 70px 20px;
+    margin-left: 840px;
+    padding: 10px;
+    background-color: #a67d2b
+    
+}
+.linhafooter{
+    height: 2px;
+    background-color: #a67d2b;
+    width: 100%;
+    position: relative;
+}
+.admbutton{
+    background-color: #723131;
+    border: 1px solid #a67d2b;
+    margin: 10px 50px;
+    padding: 8px 10px;
+}
+.nome{
+    background-color: transparent;
+    display: flex;
+    top: 130px;
+    color: white;
+    border: 1px solid white;
+    border-radius: 15px;
+    font-size: 35px;
+    margin: 25px;
+    width: 300px;
+    padding: 0px 10px;
+}
+  .texto{
+    background-color: transparent;
+    display: flex;
+    top: 200px;
+    color: white;
+    border: 1px solid white;
+    border-radius: 15px;
+    font-size: 35px;
+    margin: 25px;
+    width: 800px;
+    padding: 110px 10px;
+    padding-top: 5px;
+}
+.avaliacao{
+    display: flex;
+    background-color: #723131;
+    top: 410px;
+    border: 1px solid #a67d2b;
+    color: white;
+    font-size: 30px;
+    left: 45px;
+    border-radius: 7px;
+    padding: 13px 20px;
+    cursor: pointer;
+    margin: 25px;
+}
+.line{
+    width: 99%;
+    background-color: #a67d2b;
+    height: 3px;
+    position: absolute;
+    top: 1380px;
+  }
+  .ava{
+    display: flex;
+    position: absolute;
+    color: black;
+    border: 1px solid white;
+    background-color: white;
+    top: 1350px;
+    z-index: 1;
+    left: 35px;
+    font-size: 40px;
+    border-radius: 10px;
+    padding: 10px 40px 10px; 
+  }
+  .helena{
+    color: white;
+    display: flex;
+    position: absolute;
+    background-color: #723131;
+    border: 1px solid #a67d2b;
+    top: 1460px;
+    font-size: 40px;
+    border-radius: 10px;
+    left: 35px;
+    padding: 5px 25px;
+  }
+  .helenava{
+    color: white;
+    display: flex;
+    position: absolute;
+    top: 1540px;
+    font-size: 25px;
+    left: 35px;
+  }
+  .helenavaum{
+    color: white;
+    display: flex;
+    top: 1570px;
+    font-size: 25px;
+    left: 35px;
+    position: absolute;
+  }
+  .helenavadois{
+    color: white;
+    display: flex;
+    top: 1600px;
+    font-size: 25px;
+    left: 35px;
+    position: absolute;
+  }
+  .helenavatres{
+    color: white;
+    display: flex;
+    top: 1630px;
+    font-size: 25px;
+    left: 35px;
+    position: absolute;
+  }
+  .luiza{
+    color: white;
+    display: flex;
+    background-color: #723131;
+    border: 1px solid #a67d2b;
+    top: 1460px;
+    font-size: 40px;
+    border-radius: 10px;
+    left: 600px;
+    padding: 5px 25px;
+    position: absolute;
+  }
+  .luizaum{
+    color: white;
+    display: flex;
+    top: 1540px;
+    font-size: 25px;
+    left: 580px;
+    position: absolute;
+  }
+  .luizadois{
+    color: white;
+    display: flex;
+    top: 1570px;
+    font-size: 25px;
+    left: 570px;
+    position: absolute;
+  }
+  .luizatres{
+    color: white;
+    display: flex;
+    top: 1600px;
+    font-size: 25px;
+    left: 550px;
+    position: absolute;
+  }
+  .luizaquatro{
+    color: white;
+    display: flex;
+    top: 1630px;
+    font-size: 25px;
+    left: 555px;
+    position: absolute;
+  }
+  .manuela{
+    color: white;
+    display: flex;
+    background-color: #723131;
+    border: 1px solid #a67d2b;
+    top: 1460px;
+    font-size: 40px;
+    border-radius: 10px;
+    left: 1100px;
+    padding: 5px 25px;
+    position: absolute;
+  }
+  .manuelaum{
+    color: white;
+    display: flex;
+    top: 1540px;
+    font-size: 25px;
+    left: 1055px;
+    position: absolute;
+  }
+  .manueladois{
+    color: white;
+    display: flex;
+    top: 1570px;
+    font-size: 25px;
+    left: 1060px;
+    position: absolute;
+  }
+  .manuelatres{
+    color: white;
+    display: flex;
+    top: 1600px;
+    font-size: 25px;
+    left: 1075px;
+    position: absolute;
+  }
+  .manuelaquatro{
+    color: white;
+    display: flex;
+    top: 1630px;
+    font-size: 25px;
+    left: 1085px;
+    position: absolute;
+  }
+  .cecilia{
+    color: white;
+    display: flex;
+    background-color: #723131;
+    border: 1px solid #a67d2b;
+    top: 1460px;
+    font-size: 40px;
+    border-radius: 10px;
+    left: 1650px;
+    padding: 5px 25px;
+    position: absolute;
+  }
+  .ceciliaum{
+    color: white;
+    display: flex;
+    top: 1540px;
+    font-size: 25px;
+    left: 1560px;
+    position: absolute;
+  }
+  .ceciliadois{
+    color: white;
+    display: flex;
+    top: 1570px;
+    font-size: 25px;
+    left: 1620px;
+    position: absolute;
+  }
+  .ceciliatres{
+    color: white;
+    display: flex;
+    top: 1600px;
+    font-size: 25px;
+    left: 1585px;
+    position: absolute;
+  }
+  .ceciliaquatro{
+    color: white;
+    display: flex;
+    top: 1630px;
+    font-size: 25px;
+    left: 1520px;
+    position: absolute;
+  }
+
+@media screen and (max-width:1024px) {
+    body{
+      width: 180%;
+    }
+    main{
+      width: 1670px;
+    }
+    
+    header{
+        height: 120px;
+    }
+    header img{
+        width: 190px;
+    }
+    .menu {
+        font-size: xx-large;
+        gap: 100px;
+        margin-left: 75px;
+    }
+    h1{ 
+        margin-left: -100px;
+    }
+    .linha{
+        width: 1650px;
+        margin-left: -120px;
+    }
+    .dias-semana{
+      
+        margin-left: 50px;
+        white-space: pre-line;
+    }
+    .dia{
+      display: none;
+    }
+    .dia2{
+      display: none;
+    }
+    .horas{
+        margin-left: 50px;
+    }
+    label{
+        margin-left: 50px;
+    }
+    select{
+        margin-left: 50px   
+    }
+    .agendar{
+        margin-left: 750px;
+    }
+    .admbutton{
+        margin-left: 40px;
+       margin-top: -100px;
+    }
+    .linhafooter{
+      width: 1730px;
+     
+    }
+    .nome{
+      margin-left: 50px;
+    }
+    .texto{
+      margin-left: 50px;
+    }
+    .avaliacao{
+      margin-left: 50px;
+    }
+    .ava{
+      margin-left: 30px;
+      margin-top: -200px;
+    }
+    .line{
+      width: 1730px;
+      margin-left: 0px;
+      margin-top: -195px;
+    }
+    .helena{
+      margin-top: -180px;
+    }
+    .helenava{
+      margin-top: -180px;
+    }
+    .helenavaum{
+      margin-top: -180px;
+    }
+    .helenavadois{
+      margin-top: -180px;
+    }
+    .helenavatres{
+      margin-top: -180px;
+    }
+    .luiza{
+      margin-top: -180px;
+    }
+    .luizaum{
+      margin-top: -180px;
+    }
+    .luizadois{
+      margin-top: -180px;
+    }
+    .luizatres{
+      margin-top: -180px;
+    }
+    .luizaquatro{
+      margin-top: -180px;
+    }
+    .manuela{
+      margin-top: -180px;
+    
+    }
+    .manuelaum{
+      margin-top: -180px;
+      width: 300px;
+      
+    }
+    .manueladois{
+      margin-top: -180px;
+      width: 300px;
+    }
+    .manuelatres{
+      margin-top: -180px;
+      width: 300px;
+    }
+    .manuelaquatro{
+      margin-top: -180px;
+      width: 300px;
+    }
+    .cecilia{
+     display: none;
+    }
+    .ceciliaum{
+      display: none;
+    }    
+    .ceciliadoi{
+      display: none;
+    }
+    .ceciliadois{
+      display: none;
+    }    
+    .ceciliatres{
+      display: none;
+    }    
+    .ceciliaquatro{
+      display: none;
+    }    
+    /* @media screen and (max-width: 390px;){
+      body{
+        width: 200%;
+      }
+      main{
+        width: 1670px;
+      }
+      
+      header{
+          height: 120px;
+      }
+      header img{
+          width: 190px;
+      } */
+    }
+  
